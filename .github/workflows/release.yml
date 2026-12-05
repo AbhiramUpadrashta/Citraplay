@@ -1,5 +1,5 @@
-# BubbleMac Player's code is private (AbhiramUpadrashta/BubbleMacPlayer-src). This public repo builds the Mac app and publishes it.
-name: Build & Release BubbleMac Player
+# Citraplay's code is private (AbhiramUpadrashta/Citraplay-src). This public repo builds the Mac app and publishes it.
+name: Build & Release Citraplay
 on:
   push: { branches: [main], paths: ["release.txt", ".github/workflows/release.yml"] }
   workflow_dispatch: {}
@@ -10,7 +10,7 @@ jobs:
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
-        with: { repository: AbhiramUpadrashta/BubbleMacPlayer-src, ssh-key: "${{ secrets.SRC_KEY }}" }
+        with: { repository: AbhiramUpadrashta/Citraplay-src, ssh-key: "${{ secrets.SRC_KEY }}" }
       - name: Build
         run: |
           set -o pipefail
@@ -18,10 +18,11 @@ jobs:
       - name: Package
         run: |
           cd build
-          ditto -c -k --sequesterRsrc --keepParent "BubbleMac Player.app" BubbleMacPlayer.zip
-          mkdir dmg && cp -R "BubbleMac Player.app" dmg/ && ln -s /Applications dmg/Applications
-          hdiutil create -volname "BubbleMac Player" -srcfolder dmg -ov -format UDZO BubbleMacPlayer.dmg >/dev/null
-          shasum -a 256 BubbleMacPlayer.zip > BubbleMacPlayer.zip.sha256
+          ditto -c -k --sequesterRsrc --keepParent "Citraplay.app" Citraplay.zip
+          mkdir dmg && cp -R "Citraplay.app" dmg/ && ln -s /Applications dmg/Applications
+          hdiutil create -volname "Citraplay" -srcfolder dmg -ov -format UDZO Citraplay.dmg >/dev/null
+          shasum -a 256 Citraplay.zip > Citraplay.zip.sha256
+          cp Citraplay.zip BubbleMacPlayer.zip   # BubbleMac Player 2.0 updaters look for this name
       - name: Should release?
         id: rel
         env: { GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}" }
@@ -38,18 +39,19 @@ jobs:
           import base64, os
           from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
           k = Ed25519PrivateKey.from_private_bytes(base64.b64decode(os.environ["KEY"]))
-          d = open("build/BubbleMacPlayer.zip", "rb").read()
-          open("build/BubbleMacPlayer.zip.sig", "w").write(base64.b64encode(k.sign(d)).decode() + "\n")
+          d = open("build/Citraplay.zip", "rb").read()
+          sig = base64.b64encode(k.sign(d)).decode() + "\n"
+          open("build/Citraplay.zip.sig", "w").write(sig); open("build/BubbleMacPlayer.zip.sig", "w").write(sig)
           PY
       - name: Publish release
         if: steps.rel.outputs.go == 'true'
         env: { GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}" }
         run: |
           V=${{ steps.rel.outputs.version }}
-          gh release create "v$V" build/BubbleMacPlayer.dmg build/BubbleMacPlayer.zip build/BubbleMacPlayer.zip.sig build/BubbleMacPlayer.zip.sha256 \
-            --title "BubbleMac Player $V" --latest --notes "BubbleMac Player $V — the modern media player for Mac. Free, by Bubbles · Abhiram Upadrashta.
+          gh release create "v$V" build/Citraplay.dmg build/Citraplay.zip build/Citraplay.zip.sig build/Citraplay.zip.sha256 build/BubbleMacPlayer.zip build/BubbleMacPlayer.zip.sig \
+            --title "Citraplay $V" --latest --notes "Citraplay $V — the modern media player for Mac. Free, by Mr Zestaro & Co · Abhiram Upadrashta.
 
-          **Install:** download BubbleMacPlayer.dmg, open it and drag BubbleMac Player to Applications. The first time, right-click the app → Open.
+          **Install:** download Citraplay.dmg, open it and drag Citraplay to Applications. The first time, right-click the app → Open.
           Works on macOS 14 Sonoma or later, Apple silicon and Intel.
 
-          Website: https://bubbles.foo.ng/BubbleMacPlayer/"
+          Website: https://bubbles.foo.ng/Citraplay/"

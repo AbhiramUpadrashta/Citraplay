@@ -2,21 +2,21 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<link rel="canonical" href="https://bubbles.foo.ng/BubbleMacPlayer/">
-<meta property="og:url" content="https://bubbles.foo.ng/BubbleMacPlayer/">
+<link rel="canonical" href="https://bubbles.foo.ng/Citraplay/">
+<meta property="og:url" content="https://bubbles.foo.ng/Citraplay/">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BubbleMac Player — the modern media player for Mac · Bubbles</title>
-<meta name="description" content="BubbleMac Player is a free, modern media player for macOS by Bubbles. Plays MKV, MP4, AVI, WebM, FLAC and more, with picture-in-picture, music mode, thumbnail previews, subtitles and trackpad gestures.">
-<meta property="og:title" content="BubbleMac Player — the modern media player for Mac">
-<meta property="og:description" content="Free, beautiful and plays almost anything. By Bubbles · Abhiram Upadrashta.">
-<meta property="og:image" content="https://bubbles.foo.ng/BubbleMacPlayer/img/icon-512.png">
-<meta name="theme-color" content="#f6f7ff">
+<title>Citraplay — the modern media player for Mac · Mr Zestaro &amp; Co</title>
+<meta name="description" content="Citraplay is a free, modern media player for macOS by Mr Zestaro & Co. Plays MKV, MP4, AVI, WebM, FLAC and more, with picture-in-picture, music mode, thumbnail previews, subtitles and trackpad gestures.">
+<meta property="og:title" content="Citraplay — the modern media player for Mac">
+<meta property="og:description" content="Free, beautiful and plays almost anything. By Mr Zestaro & Co · Abhiram Upadrashta.">
+<meta property="og:image" content="https://bubbles.foo.ng/Citraplay/img/icon-512.png">
+<meta name="theme-color" content="#fbfdf0">
 <link rel="icon" href="img/icon-64.png"><link rel="apple-touch-icon" href="img/icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f6f7ff;--bg2:#ffffff;--ink:#14152b;--mute:#5c6080;--line:#e3e5f5;--blue:#4fbeff;--violet:#8f6bff;--pink:#ff7ac8;--card:#ffffffcc;--shadow:0 30px 80px -30px #5b4bd455}
-@media (prefers-color-scheme:dark){:root{--bg:#0c0d1a;--bg2:#121427;--ink:#f1f2ff;--mute:#a3a7c8;--line:#262a48;--card:#181a33cc;--shadow:0 30px 90px -30px #000}}
+:root{--bg:#fbfdf0;--bg2:#ffffff;--ink:#0f2a1d;--mute:#557064;--line:#e2edd0;--blue:#ffd23f;--violet:#1fae5b;--pink:#c6f432;--card:#ffffffcc;--shadow:0 30px 80px -30px #14824a55}
+@media (prefers-color-scheme:dark){:root{--bg:#07140d;--bg2:#0d1f15;--ink:#f1f2ff;--mute:#9fbcaa;--line:#1d3a29;--card:#0f2418cc;--shadow:0 30px 90px -30px #000}}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
@@ -24,7 +24,7 @@ a{color:inherit;text-decoration:none}
 .wrap{max-width:1140px;margin:0 auto;padding:0 22px;position:relative}
 /* floating bubbles */
 .bubbles{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
-.bubbles i{position:absolute;bottom:-160px;border-radius:50%;background:radial-gradient(circle at 30% 28%,#ffffffcc 0 8%,transparent 9%),radial-gradient(circle at 50% 50%,transparent 58%,#ffffff55 70%,transparent 72%),linear-gradient(140deg,#4fbeff22,#8f6bff22);border:1px solid #ffffff66;animation:rise linear infinite}
+.bubbles i{position:absolute;bottom:-160px;border-radius:50%;background:radial-gradient(circle at 30% 28%,#ffffffcc 0 8%,transparent 9%),radial-gradient(circle at 50% 50%,transparent 58%,#ffffff55 70%,transparent 72%),linear-gradient(140deg,#ffd23f22,#1fae5b22);border:1px solid #ffffff66;animation:rise linear infinite}
 @keyframes rise{to{transform:translate(var(--dx),-130vh)}}
 nav{position:sticky;top:0;z-index:20;backdrop-filter:saturate(1.6) blur(18px);-webkit-backdrop-filter:saturate(1.6) blur(18px);background:color-mix(in srgb,var(--bg) 72%,transparent);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;gap:22px;height:64px}
@@ -33,12 +33,12 @@ nav .wrap{display:flex;align-items:center;gap:22px;height:64px}
 nav .sp{flex:1}
 nav a.l{color:var(--mute);font-size:14.5px;font-weight:500}
 nav a.l:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:999px;font-weight:700;font-size:15.5px;color:#fff;background:linear-gradient(100deg,var(--blue),var(--violet));box-shadow:0 14px 34px -10px #8f6bffaa,inset 0 1px 0 #ffffff66;transition:.25s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 20px 40px -10px #8f6bffcc,inset 0 1px 0 #ffffff66}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:999px;font-weight:700;font-size:15.5px;color:#fff;background:linear-gradient(100deg,var(--blue),var(--violet));box-shadow:0 14px 34px -10px #1fae5baa,inset 0 1px 0 #ffffff66;transition:.25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 20px 40px -10px #1fae5bcc,inset 0 1px 0 #ffffff66}
 .btn.sm{padding:8px 16px;font-size:13.5px}
 .btn.ghost{background:var(--bg2);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
 header{position:relative;z-index:1;text-align:center;padding:76px 0 30px}
-.icon{width:132px;height:132px;filter:drop-shadow(0 22px 40px #6e5bff55);animation:bob 6s ease-in-out infinite}
+.icon{width:132px;height:132px;filter:drop-shadow(0 22px 40px #1fae5b55);animation:bob 6s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(-10px) rotate(-2deg)}}
 h1{font-size:clamp(40px,6.4vw,76px);line-height:1.02;letter-spacing:-.035em;font-weight:800;margin-top:22px}
 h1 span{background:linear-gradient(100deg,var(--blue),var(--violet) 55%,var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -61,12 +61,12 @@ h1 span{background:linear-gradient(100deg,var(--blue),var(--violet) 55%,var(--pi
 .osc .tl{display:flex;align-items:center;gap:10px;color:#ffffffd0;font-size:11.5px;font-weight:600}
 .osc .track{flex:1;height:6px;border-radius:9px;background:#ffffff33;position:relative}
 .osc .track b{position:absolute;left:0;top:0;bottom:0;width:38%;border-radius:9px;background:linear-gradient(90deg,var(--blue),var(--violet))}
-.osc .track em{position:absolute;left:38%;top:50%;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 4px #8f6bff}
+.osc .track em{position:absolute;left:38%;top:50%;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 4px #1fae5b}
 .osc .prev{position:absolute;left:calc(38% - 80px);bottom:28px;width:160px;padding:5px;border-radius:12px;background:#ffffff26;backdrop-filter:blur(16px);border:1px solid #ffffff44;text-align:center}
 .osc .prev div{height:84px;border-radius:8px;background:radial-gradient(120% 90% at 70% 110%,#ff9a62,#ff5f8f 30%,#7b4cff 60%,#1c1f5c)}
 .osc .row{display:flex;align-items:center;justify-content:center;gap:clamp(8px,2vw,20px);margin-top:10px;color:#fffd}
 .osc .row svg{width:18px;height:18px;fill:currentColor}
-.osc .play{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(120deg,var(--blue),var(--violet));box-shadow:0 0 18px #8f6bffaa,inset 0 0 0 1px #ffffff88}
+.osc .play{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(120deg,var(--blue),var(--violet));box-shadow:0 0 18px #1fae5baa,inset 0 0 0 1px #ffffff88}
 .osc .play svg{width:16px;height:16px}
 .osc .sp{flex:1}
 @media(max-width:700px){.osc .prev{display:none}.sub{top:58%}.osc .hide{display:none}}
@@ -77,12 +77,12 @@ h2{font-size:clamp(30px,4.2vw,48px);line-height:1.08;letter-spacing:-.03em;font-
 .intro{color:var(--mute);font-size:18px;max-width:620px;margin-top:14px}
 .split{display:grid;grid-template-columns:1.05fr 1fr;gap:60px;align-items:center}
 .split.rev .art{order:-1}
-.art{border-radius:26px;min-height:320px;position:relative;overflow:hidden;background:linear-gradient(150deg,#e7f6ff,#efe9ff 60%,#ffe9f6);box-shadow:var(--shadow);border:1px solid var(--line)}
-@media (prefers-color-scheme:dark){.art{background:linear-gradient(150deg,#13243d,#1d1840 60%,#2b1532)}}
+.art{border-radius:26px;min-height:320px;position:relative;overflow:hidden;background:linear-gradient(150deg,#fffbe0,#eefad8 60%,#e3f7e8);box-shadow:var(--shadow);border:1px solid var(--line)}
+@media (prefers-color-scheme:dark){.art{background:linear-gradient(150deg,#16301c,#123020 60%,#1c2a12)}}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;backdrop-filter:blur(12px);transition:.3s}
 .card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
-.card .ic{width:46px;height:46px;border-radius:15px;display:grid;place-items:center;background:linear-gradient(130deg,var(--blue),var(--violet));color:#fff;box-shadow:0 10px 24px -8px #8f6bffaa,inset 0 1px 0 #ffffff77}
+.card .ic{width:46px;height:46px;border-radius:15px;display:grid;place-items:center;background:linear-gradient(130deg,var(--blue),var(--violet));color:#fff;box-shadow:0 10px 24px -8px #1fae5baa,inset 0 1px 0 #ffffff77}
 .card .ic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .card h3{font-size:18px;margin-top:16px;letter-spacing:-.01em}
 .card p{color:var(--mute);font-size:15px;margin-top:6px}
@@ -94,14 +94,14 @@ h2{font-size:clamp(30px,4.2vw,48px);line-height:1.08;letter-spacing:-.03em;font-
 .pip .desk i{display:block;height:12px;border-radius:6px;background:var(--line);margin:18px 22px 0;width:60%}.pip .desk i:nth-child(2){width:80%}.pip .desk i:nth-child(3){width:45%}
 .pip .mini{position:absolute;right:42px;bottom:42px;width:46%;aspect-ratio:16/9;border-radius:14px;background:radial-gradient(120% 90% at 70% 110%,#ff9a62,#ff5f8f 30%,#7b4cff 60%,#1c1f5c);box-shadow:0 24px 50px -12px #000a;border:2px solid #fff;animation:bob 5s ease-in-out infinite}
 .music{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:22px;padding:30px}
-.music .cover{width:150px;height:150px;border-radius:22px;background:linear-gradient(140deg,var(--blue),var(--violet) 60%,var(--pink));box-shadow:0 24px 40px -14px #6e5bffaa;display:grid;place-items:center;color:#fff;font-size:56px}
+.music .cover{width:150px;height:150px;border-radius:22px;background:linear-gradient(140deg,var(--blue),var(--violet) 60%,var(--pink));box-shadow:0 24px 40px -14px #1fae5baa;display:grid;place-items:center;color:#fff;font-size:56px}
 .music .meta b{display:block;font-size:20px}.music .meta span{color:var(--mute)}
 .eq{display:flex;gap:4px;align-items:flex-end;height:34px;margin-top:14px}.eq i{width:6px;border-radius:3px;background:linear-gradient(var(--violet),var(--blue));animation:eq 1s ease-in-out infinite}
 @keyframes eq{0%,100%{height:20%}50%{height:100%}}
 .keys{position:absolute;inset:0;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:34px;align-content:center}
 .keys kbd{font-family:inherit;display:grid;place-items:center;height:62px;border-radius:14px;background:var(--bg2);border:1px solid var(--line);box-shadow:0 4px 0 var(--line);font-weight:700;font-size:15px}
 .keys kbd small{display:block;font-size:10.5px;color:var(--mute);font-weight:600}
-.keys kbd.hot{background:linear-gradient(130deg,var(--blue),var(--violet));color:#fff;border:none;box-shadow:0 4px 0 #6a4fd6}.keys kbd.hot small{color:#ffffffcc}
+.keys kbd.hot{background:linear-gradient(130deg,var(--blue),var(--violet));color:#fff;border:none;box-shadow:0 4px 0 #14824a}.keys kbd.hot small{color:#ffffffcc}
 .faq{max-width:760px;margin-top:34px}
 .faq details{border-bottom:1px solid var(--line);padding:18px 4px}
 .faq summary{cursor:pointer;font-weight:700;font-size:17px;list-style:none;display:flex;justify-content:space-between}
@@ -109,7 +109,7 @@ h2{font-size:clamp(30px,4.2vw,48px);line-height:1.08;letter-spacing:-.03em;font-
 .faq details[open] summary::after{content:"–"}
 .faq p{color:var(--mute);margin-top:10px}
 .final{text-align:center;padding:120px 0 110px}
-.final .card{max-width:760px;margin:0 auto;padding:54px 30px;background:linear-gradient(140deg,#4fbeff1a,#8f6bff1f 60%,#ff7ac81a),var(--card)}
+.final .card{max-width:760px;margin:0 auto;padding:54px 30px;background:linear-gradient(140deg,#ffd23f1a,#1fae5b1f 60%,#c6f4321a),var(--card)}
 footer{position:relative;z-index:1;border-top:1px solid var(--line);padding:30px 0;color:var(--mute);font-size:13.5px}
 footer .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
 footer .sp{flex:1}
@@ -122,26 +122,26 @@ footer .sp{flex:1}
 <body>
 <div class="bubbles" id="bubbles"></div>
 <nav><div class="wrap">
-  <a class="brand" href="./"><img src="img/icon-64.png" alt="">BubbleMac Player</a>
+  <a class="brand" href="./"><img src="img/icon-64.png" alt="">Citraplay</a>
   <span class="sp"></span>
   <a class="l opt" href="#features">Features</a><a class="l opt" href="#formats">Formats</a><a class="l opt" href="#faq">FAQ</a>
-  <a class="l" href="https://bubbles.foo.ng/">Bubbles</a>
-  <a class="btn sm" href="https://github.com/AbhiramUpadrashta/BubbleMacPlayer/releases/latest/download/BubbleMacPlayer.dmg">Download</a>
+  <a class="l" href="https://bubbles.foo.ng/">Mr Zestaro &amp; Co</a>
+  <a class="btn sm" href="https://github.com/AbhiramUpadrashta/Citraplay/releases/latest/download/Citraplay.dmg">Download</a>
 </div></nav>
 
 <header><div class="wrap">
-  <img class="icon" src="img/icon-512.png" alt="BubbleMac Player icon">
+  <img class="icon" src="img/icon-512.png" alt="Citraplay icon">
   <h1>The <span>modern media player</span><br>for your Mac</h1>
-  <p class="lead">BubbleMac Player plays almost anything you throw at it — beautifully. A calm glass interface, picture-in-picture, music mode and trackpad gestures, built for macOS.</p>
+  <p class="lead">Citraplay plays almost anything you throw at it — beautifully. A calm glass interface, picture-in-picture, music mode and trackpad gestures, built for macOS.</p>
   <div class="cta">
-    <a class="btn" id="dl" href="https://github.com/AbhiramUpadrashta/BubbleMacPlayer/releases/latest/download/BubbleMacPlayer.dmg">
+    <a class="btn" id="dl" href="https://github.com/AbhiramUpadrashta/Citraplay/releases/latest/download/Citraplay.dmg">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>Download for Mac</a>
     <a class="btn ghost" href="#features">See what it does</a>
   </div>
   <p class="req">Free · macOS 14 Sonoma or later · Apple silicon &amp; Intel <span id="ver"></span></p>
-  <p class="by">Made by <b>Bubbles</b> · Abhiram Upadrashta</p>
+  <p class="by">Made by <b>Mr Zestaro &amp; Co</b> · Abhiram Upadrashta</p>
 
-  <div class="shot rv" aria-label="BubbleMac Player playing a video">
+  <div class="shot rv" aria-label="Citraplay playing a video">
     <div class="scene"><div class="sun"></div><div class="hills"></div><div id="stars"></div></div>
     <div class="bar"><i></i><i></i><i></i><b>Golden Hour.mkv</b></div>
     <div class="sub">The sky never looked this good.</div>
@@ -203,25 +203,25 @@ footer .sp{flex:1}
 <section id="faq"><div class="wrap">
   <div class="rv"><span class="eyebrow">Questions</span><h2>Good to know</h2></div>
   <div class="faq rv">
-    <details open><summary>Is BubbleMac Player free?</summary><p>Yes. Free to download and use, with no ads and no account. It's made by Bubbles · Abhiram Upadrashta.</p></details>
-    <details><summary>macOS says it can't check the app for malicious software.</summary><p>The first time only: right-click BubbleMac Player in Applications and choose <b>Open</b>, then Open again. After that it opens normally. The app also offers to move itself to Applications.</p></details>
-    <details><summary>How do updates work?</summary><p>BubbleMac Player checks for new versions by itself (you can turn this off in Settings) and installs them in a few seconds. Every update is signed, so only real updates from Bubbles are accepted.</p></details>
+    <details open><summary>Is Citraplay free?</summary><p>Yes. Free to download and use, with no ads and no account. It's made by Mr Zestaro & Co · Abhiram Upadrashta.</p></details>
+    <details><summary>macOS says it can't check the app for malicious software.</summary><p>The first time only: right-click Citraplay in Applications and choose <b>Open</b>, then Open again. After that it opens normally. The app also offers to move itself to Applications.</p></details>
+    <details><summary>How do updates work?</summary><p>Citraplay checks for new versions by itself (you can turn this off in Settings) and installs them in a few seconds. Every update is signed, so only real updates from Mr Zestaro & Co are accepted.</p></details>
     <details><summary>Does it send my videos anywhere?</summary><p>No. Everything happens on your Mac. Formats that need preparing are converted locally and kept in your Caches folder for a week.</p></details>
     <details><summary>Which Macs are supported?</summary><p>Any Mac with macOS 14 Sonoma or newer — Apple silicon and Intel.</p></details>
   </div>
 </div></section>
 
 <div class="final"><div class="wrap"><div class="card rv">
-  <img src="img/icon-180.png" alt="" style="width:84px;height:84px;filter:drop-shadow(0 14px 24px #6e5bff55)">
+  <img src="img/icon-180.png" alt="" style="width:84px;height:84px;filter:drop-shadow(0 14px 24px #1fae5b55)">
   <h2 style="margin-top:14px">Press play on something good.</h2>
-  <p class="intro" style="margin:12px auto 26px">Download BubbleMac Player and drop in your first video.</p>
-  <a class="btn" href="https://github.com/AbhiramUpadrashta/BubbleMacPlayer/releases/latest/download/BubbleMacPlayer.dmg">Download for Mac</a>
+  <p class="intro" style="margin:12px auto 26px">Download Citraplay and drop in your first video.</p>
+  <a class="btn" href="https://github.com/AbhiramUpadrashta/Citraplay/releases/latest/download/Citraplay.dmg">Download for Mac</a>
 </div></div></div>
 
 <footer><div class="wrap">
-  <span>© 2026 Abhiram Upadrashta · <a href="https://bubbles.foo.ng/" style="color:var(--violet);font-weight:700">Bubbles</a>. All rights reserved.</span>
+  <span>© 2026 Abhiram Upadrashta · <a href="https://bubbles.foo.ng/" style="color:var(--violet);font-weight:700">Mr Zestaro &amp; Co</a>. All rights reserved.</span>
   <span class="sp"></span>
-  <a href="https://github.com/AbhiramUpadrashta/BubbleMacPlayer/releases">Release notes</a>
+  <a href="https://github.com/AbhiramUpadrashta/Citraplay/releases">Release notes</a>
   <span>Uses <a href="https://ffmpeg.org" style="text-decoration:underline">FFmpeg</a></span>
 </div></footer>
 
@@ -234,7 +234,7 @@ footer .sp{flex:1}
   for(var j=0;j<40;j++){var t=document.createElement("i");t.className="star";t.style.cssText="left:"+Math.random()*100+"%;top:"+Math.random()*45+"%;animation-delay:"+(-Math.random()*3)+"s";st.appendChild(t)}
   var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.12});
   document.querySelectorAll(".rv").forEach(function(x){io.observe(x)});
-  fetch("https://api.github.com/repos/AbhiramUpadrashta/BubbleMacPlayer/releases/latest").then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&j.tag_name)document.getElementById("ver").textContent="· version "+j.tag_name.replace(/^v/,"")}).catch(function(){});
+  fetch("https://api.github.com/repos/AbhiramUpadrashta/Citraplay/releases/latest").then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&j.tag_name)document.getElementById("ver").textContent="· version "+j.tag_name.replace(/^v/,"")}).catch(function(){});
 })();
 </script>
 </body>
