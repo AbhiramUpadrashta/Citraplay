@@ -2,7 +2,7 @@
 
 The modern media player for Mac — **by Mr Zestaro & Co · Abhiram Upadrashta**. Free to download and use; all rights reserved.
 
-**Website:** https://bubbles.foo.ng/Citraplay/ · **Download:** [latest release](https://github.com/AbhiramUpadrashta/Citraplay/releases/latest) (Citraplay.dmg)
+**Website:** https://zestaro.foo.ng/Citraplay/ · **Download:** [latest release](https://github.com/AbhiramUpadrashta/Citraplay/releases/latest) (Citraplay.dmg)
 
 Plays almost anything (MP4, MOV, MKV, AVI, WebM, FLV, WMV, MP3, FLAC, OGG…), with picture-in-picture, a music mode,
 thumbnail previews on the timeline, subtitles (SRT, VTT, ASS and built-in tracks), audio-track switching, playlists,
